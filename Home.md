@@ -9,7 +9,7 @@ Self-learning notes.
 
 ## JavaScript
 
-* [JavaScript Basic Knowledage Learning Note](js/javascript-learning-note.md)
+* [JavaScript Basic Knowledage Learning Note](js/javascript-learning-note)
 * [JavaScript Object Learning Note](js/javascript-learning-object-note.md)
 * [JavaScript Array Learning Note](js/javascript-learning-array-note.md)
 * [JavaScript Function Learning Note](js/javascript-learning-function-note.md) 
