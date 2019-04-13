@@ -4,7 +4,7 @@ Self-learning notes.
 
 ## HTML
 
-* [HTML basic Learning Note](html-learning-note.md)
+* [HTML basic Learning Note](html-learning-note)
 * [HTML Web Learning Notes](html/html-web-notes.md)
 
 ## JavaScript
