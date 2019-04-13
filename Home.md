@@ -4,12 +4,12 @@ Self-learning notes.
 
 ## HTML
 
-* [HTML basic Learning Note](html/html-learning-note.md)
+* [HTML basic Learning Note](html-learning-note.md)
 * [HTML Web Learning Notes](html/html-web-notes.md)
 
 ## JavaScript
 
-* [JavaScript Basic Knowledage Learning Note](js/javascript-learning-note)
+* [JavaScript Basic Knowledage Learning Note](js/javascript-learning-note.md)
 * [JavaScript Object Learning Note](js/javascript-learning-object-note.md)
 * [JavaScript Array Learning Note](js/javascript-learning-array-note.md)
 * [JavaScript Function Learning Note](js/javascript-learning-function-note.md) 
